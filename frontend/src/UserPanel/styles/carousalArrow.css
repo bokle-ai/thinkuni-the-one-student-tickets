@@ -1,0 +1,22 @@
+.custom-nav {
+    background-color: rgba(0, 0, 0, 0.5);
+    color: white;
+    border-radius: 50%;
+    width: 30px;
+    height: 30px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    transition: background-color 0.3s;
+  }
+  
+  .custom-nav:hover {
+    background-color: rgba(0, 0, 0, 0.8);
+  }
+  
+  .swiper-button-prev::after,
+  .swiper-button-next::after {
+    font-size: 10px;
+    font-weight: bold;
+  }
+  

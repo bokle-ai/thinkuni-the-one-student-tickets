@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="720" viewBox="0 0 720 720">
+  <rect width="720" height="720" rx="44" fill="#f5f2ed"/>
+  <rect x="46" y="46" width="628" height="628" rx="32" fill="#fff" stroke="#1c1c1c" stroke-width="4" stroke-dasharray="14 12"/>
+  <path d="M238 250h-62v62M482 250h62v62M238 470h-62v-62M482 470h62v-62" fill="none" stroke="#ff5722" stroke-width="18" stroke-linecap="round"/>
+  <text x="360" y="344" font-family="Arial, sans-serif" font-size="34" font-weight="700" text-anchor="middle" fill="#1c1c1c">PAYMENT QR</text>
+  <text x="360" y="390" font-family="Arial, sans-serif" font-size="22" text-anchor="middle" fill="#68645e">Add the supplied QR screenshot</text>
+</svg>

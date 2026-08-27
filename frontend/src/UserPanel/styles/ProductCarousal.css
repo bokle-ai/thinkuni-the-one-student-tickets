@@ -1,0 +1,64 @@
+/* Ensure the container wraps the slider properly */
+.custom-swiper-container {
+    position: relative;
+    padding: 0 50px; /* Space for outside arrows */
+  }
+  
+  /* Adjust Swiper Slide */
+  .swiper-slide {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+  
+  }
+  
+  /* Custom Navigation Buttons */
+
+  .custom-prev, .custom-next {
+    position: absolute;
+    top: 50%;
+    transform: translateY(-50%);
+    background-color: rgba(0, 0, 0, 0.6);
+    color: white;
+    font-size: 20px;
+    width: 40px;
+    height: 40px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border-radius: 50%;
+    z-index: 10;
+    cursor: pointer;
+}
+
+.custom-prev { left: 10px; }
+.custom-next { right: 10px; }
+
+.custom-prev:hover, .custom-next:hover {
+    background-color: rgba(255, 255, 255, 0.9);
+    color: black;
+}
+  
+  /* Adjust spacing for responsiveness */
+  @media (max-width: 1024px) {
+    .swiper-button-prev {
+      left: -30px;
+    }
+    .swiper-button-next {
+      right: -30px;
+    }
+    .custom-swiper-container {
+        padding: 0 4px; /* Space for outside arrows */
+      }
+  }
+  
+  @media (max-width: 480px) {
+    .swiper-button-prev,
+    .swiper-button-next {
+      display: none; /* Hide arrows on very small screens */
+    }
+    .custom-swiper-container {
+        padding: 0 4px; /* Space for outside arrows */
+      }
+      
+  }
